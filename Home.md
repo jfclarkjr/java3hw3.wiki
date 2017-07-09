@@ -1,6 +1,8 @@
 Welcome to the java3hw3 wiki!
 
 Testing out the Wiki 
-# Section Heading
+# Section Heading 1
 ## Heading 2
-**Text**
+**Bold Text**
+
+# Comments
