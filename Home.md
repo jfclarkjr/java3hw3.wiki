@@ -23,3 +23,7 @@ Test of block code:
 >     block
 >     # Comment
 
+Test another code block:
+>     ls -lt
+>     cat /etc/hosts
+>     etc..
