@@ -8,15 +8,16 @@ Testing out the Wiki
 Example quote:
 
 > This is a quote
-> # Comment
 > More quote...
 
-Example code:
+Example single line of code:
+`System.out.println();`
 
-`    ls -lt;
-du -hs /etc/*`
+Another example single line of code:
 
-`    df -h`
+`System.out.println();`
+
+Test of block code:
 >     Testing code
 >     block
 >     # Comment
