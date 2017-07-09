@@ -5,7 +5,19 @@ Testing out the Wiki
 ## Heading 2
 **Bold Text**
 
-> > > >  Quotes? > > > > 
+Example quote:
 
-````# Comments
-Code here````
+> This is a quote
+> # Comment
+> More quote...
+
+Example code:
+
+`    ls -lt;
+du -hs /etc/*`
+
+`    df -h`
+>     Testing code
+>     block
+>     # Comment
+
